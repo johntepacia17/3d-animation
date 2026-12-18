@@ -1,0 +1,607 @@
+{
+ "source": "whisper:base.en+script",
+ "audio": "jet-voiceover.mp3",
+ "duration": 39.08,
+ "words": [
+  {
+   "word": "How",
+   "line": 0,
+   "start": 0.08,
+   "end": 0.22
+  },
+  {
+   "word": "does",
+   "line": 0,
+   "start": 0.22,
+   "end": 0.52
+  },
+  {
+   "word": "a",
+   "line": 0,
+   "start": 0.52,
+   "end": 0.59
+  },
+  {
+   "word": "jet",
+   "line": 0,
+   "start": 0.59,
+   "end": 0.89
+  },
+  {
+   "word": "engine",
+   "line": 0,
+   "start": 0.89,
+   "end": 1.38
+  },
+  {
+   "word": "push",
+   "line": 0,
+   "start": 1.38,
+   "end": 1.71
+  },
+  {
+   "word": "a",
+   "line": 0,
+   "start": 1.71,
+   "end": 1.79
+  },
+  {
+   "word": "400-ton",
+   "line": 0,
+   "start": 1.79,
+   "end": 2.86
+  },
+  {
+   "word": "plane",
+   "line": 0,
+   "start": 2.86,
+   "end": 3.2
+  },
+  {
+   "word": "through",
+   "line": 0,
+   "start": 3.2,
+   "end": 3.79
+  },
+  {
+   "word": "the",
+   "line": 0,
+   "start": 3.79,
+   "end": 3.92
+  },
+  {
+   "word": "sky?",
+   "line": 0,
+   "start": 3.92,
+   "end": 4.56
+  },
+  {
+   "word": "It",
+   "line": 1,
+   "start": 4.56,
+   "end": 4.73
+  },
+  {
+   "word": "all",
+   "line": 1,
+   "start": 4.73,
+   "end": 4.99
+  },
+  {
+   "word": "comes",
+   "line": 1,
+   "start": 4.99,
+   "end": 5.42
+  },
+  {
+   "word": "down",
+   "line": 1,
+   "start": 5.42,
+   "end": 5.77
+  },
+  {
+   "word": "to",
+   "line": 1,
+   "start": 5.77,
+   "end": 5.94
+  },
+  {
+   "word": "four",
+   "line": 1,
+   "start": 5.94,
+   "end": 6.29
+  },
+  {
+   "word": "steps:",
+   "line": 1,
+   "start": 6.29,
+   "end": 6.84
+  },
+  {
+   "word": "suck,",
+   "line": 1,
+   "start": 6.84,
+   "end": 7.62
+  },
+  {
+   "word": "squeeze,",
+   "line": 1,
+   "start": 7.62,
+   "end": 8.8
+  },
+  {
+   "word": "bang,",
+   "line": 1,
+   "start": 8.8,
+   "end": 9.58
+  },
+  {
+   "word": "blow.",
+   "line": 1,
+   "start": 9.58,
+   "end": 10.52
+  },
+  {
+   "word": "First,",
+   "line": 2,
+   "start": 10.52,
+   "end": 11.36
+  },
+  {
+   "word": "the",
+   "line": 2,
+   "start": 11.36,
+   "end": 11.43
+  },
+  {
+   "word": "giant",
+   "line": 2,
+   "start": 11.43,
+   "end": 12
+  },
+  {
+   "word": "fan",
+   "line": 2,
+   "start": 12,
+   "end": 12.16
+  },
+  {
+   "word": "pulls",
+   "line": 2,
+   "start": 12.16,
+   "end": 12.64
+  },
+  {
+   "word": "in",
+   "line": 2,
+   "start": 12.64,
+   "end": 12.8
+  },
+  {
+   "word": "more",
+   "line": 2,
+   "start": 12.8,
+   "end": 13.08
+  },
+  {
+   "word": "than",
+   "line": 2,
+   "start": 13.08,
+   "end": 13.2
+  },
+  {
+   "word": "a",
+   "line": 2,
+   "start": 13.2,
+   "end": 13.37
+  },
+  {
+   "word": "ton",
+   "line": 2,
+   "start": 13.37,
+   "end": 13.64
+  },
+  {
+   "word": "of",
+   "line": 2,
+   "start": 13.64,
+   "end": 13.85
+  },
+  {
+   "word": "air",
+   "line": 2,
+   "start": 13.85,
+   "end": 14.19
+  },
+  {
+   "word": "every",
+   "line": 2,
+   "start": 14.19,
+   "end": 14.56
+  },
+  {
+   "word": "second.",
+   "line": 2,
+   "start": 14.56,
+   "end": 15.48
+  },
+  {
+   "word": "Next,",
+   "line": 3,
+   "start": 15.48,
+   "end": 15.94
+  },
+  {
+   "word": "rows",
+   "line": 3,
+   "start": 15.94,
+   "end": 16.29
+  },
+  {
+   "word": "of",
+   "line": 3,
+   "start": 16.29,
+   "end": 16.4
+  },
+  {
+   "word": "compressor",
+   "line": 3,
+   "start": 16.4,
+   "end": 17.18
+  },
+  {
+   "word": "blades",
+   "line": 3,
+   "start": 17.18,
+   "end": 17.68
+  },
+  {
+   "word": "squeeze",
+   "line": 3,
+   "start": 17.68,
+   "end": 18.24
+  },
+  {
+   "word": "that",
+   "line": 3,
+   "start": 18.24,
+   "end": 18.49
+  },
+  {
+   "word": "air",
+   "line": 3,
+   "start": 18.49,
+   "end": 18.68
+  },
+  {
+   "word": "to",
+   "line": 3,
+   "start": 18.68,
+   "end": 18.97
+  },
+  {
+   "word": "forty",
+   "line": 3,
+   "start": 18.97,
+   "end": 19.31
+  },
+  {
+   "word": "times",
+   "line": 3,
+   "start": 19.31,
+   "end": 19.76
+  },
+  {
+   "word": "its",
+   "line": 3,
+   "start": 19.76,
+   "end": 19.99
+  },
+  {
+   "word": "pressure.",
+   "line": 3,
+   "start": 19.99,
+   "end": 20.86
+  },
+  {
+   "word": "Then",
+   "line": 4,
+   "start": 20.86,
+   "end": 21.57
+  },
+  {
+   "word": "fuel",
+   "line": 4,
+   "start": 21.57,
+   "end": 21.81
+  },
+  {
+   "word": "sprays",
+   "line": 4,
+   "start": 21.81,
+   "end": 22.37
+  },
+  {
+   "word": "in",
+   "line": 4,
+   "start": 22.37,
+   "end": 22.56
+  },
+  {
+   "word": "and",
+   "line": 4,
+   "start": 22.56,
+   "end": 22.84
+  },
+  {
+   "word": "ignites,",
+   "line": 4,
+   "start": 22.84,
+   "end": 23.74
+  },
+  {
+   "word": "burning",
+   "line": 4,
+   "start": 23.74,
+   "end": 24.26
+  },
+  {
+   "word": "hotter",
+   "line": 4,
+   "start": 24.26,
+   "end": 24.72
+  },
+  {
+   "word": "than",
+   "line": 4,
+   "start": 24.72,
+   "end": 25.02
+  },
+  {
+   "word": "molten",
+   "line": 4,
+   "start": 25.02,
+   "end": 25.44
+  },
+  {
+   "word": "lava.",
+   "line": 4,
+   "start": 25.44,
+   "end": 26.04
+  },
+  {
+   "word": "The",
+   "line": 5,
+   "start": 26.07,
+   "end": 26.28
+  },
+  {
+   "word": "hot",
+   "line": 5,
+   "start": 26.28,
+   "end": 26.52
+  },
+  {
+   "word": "gas",
+   "line": 5,
+   "start": 26.52,
+   "end": 26.76
+  },
+  {
+   "word": "spins",
+   "line": 5,
+   "start": 26.76,
+   "end": 27.16
+  },
+  {
+   "word": "a",
+   "line": 5,
+   "start": 27.16,
+   "end": 27.3
+  },
+  {
+   "word": "turbine,",
+   "line": 5,
+   "start": 27.3,
+   "end": 28.06
+  },
+  {
+   "word": "which",
+   "line": 5,
+   "start": 28.06,
+   "end": 28.36
+  },
+  {
+   "word": "drives",
+   "line": 5,
+   "start": 28.36,
+   "end": 28.84
+  },
+  {
+   "word": "the",
+   "line": 5,
+   "start": 28.84,
+   "end": 29.07
+  },
+  {
+   "word": "fan,",
+   "line": 5,
+   "start": 29.07,
+   "end": 29.48
+  },
+  {
+   "word": "then",
+   "line": 5,
+   "start": 29.48,
+   "end": 29.8
+  },
+  {
+   "word": "blasts",
+   "line": 5,
+   "start": 29.8,
+   "end": 30.28
+  },
+  {
+   "word": "out",
+   "line": 5,
+   "start": 30.28,
+   "end": 30.52
+  },
+  {
+   "word": "the",
+   "line": 5,
+   "start": 30.52,
+   "end": 30.75
+  },
+  {
+   "word": "back.",
+   "line": 5,
+   "start": 30.75,
+   "end": 31.4
+  },
+  {
+   "word": "But",
+   "line": 6,
+   "start": 31.4,
+   "end": 31.59
+  },
+  {
+   "word": "here's",
+   "line": 6,
+   "start": 31.59,
+   "end": 31.98
+  },
+  {
+   "word": "the",
+   "line": 6,
+   "start": 31.98,
+   "end": 32.17
+  },
+  {
+   "word": "twist:",
+   "line": 6,
+   "start": 32.17,
+   "end": 32.72
+  },
+  {
+   "word": "most",
+   "line": 6,
+   "start": 32.72,
+   "end": 33.02
+  },
+  {
+   "word": "of",
+   "line": 6,
+   "start": 33.02,
+   "end": 33.17
+  },
+  {
+   "word": "the",
+   "line": 6,
+   "start": 33.17,
+   "end": 33.46
+  },
+  {
+   "word": "thrust",
+   "line": 6,
+   "start": 33.46,
+   "end": 33.84
+  },
+  {
+   "word": "comes",
+   "line": 6,
+   "start": 33.84,
+   "end": 34.23
+  },
+  {
+   "word": "from",
+   "line": 6,
+   "start": 34.23,
+   "end": 34.53
+  },
+  {
+   "word": "cold",
+   "line": 6,
+   "start": 34.53,
+   "end": 34.83
+  },
+  {
+   "word": "air",
+   "line": 6,
+   "start": 34.83,
+   "end": 35.06
+  },
+  {
+   "word": "the",
+   "line": 6,
+   "start": 35.06,
+   "end": 35.3
+  },
+  {
+   "word": "fan",
+   "line": 6,
+   "start": 35.3,
+   "end": 35.52
+  },
+  {
+   "word": "pushes",
+   "line": 6,
+   "start": 35.52,
+   "end": 35.97
+  },
+  {
+   "word": "around",
+   "line": 6,
+   "start": 35.97,
+   "end": 36.42
+  },
+  {
+   "word": "the",
+   "line": 6,
+   "start": 36.42,
+   "end": 36.64
+  },
+  {
+   "word": "core.",
+   "line": 6,
+   "start": 36.64,
+   "end": 37.24
+  },
+  {
+   "word": "Follow",
+   "line": 7,
+   "start": 37.24,
+   "end": 37.66
+  },
+  {
+   "word": "for",
+   "line": 7,
+   "start": 37.66,
+   "end": 37.78
+  },
+  {
+   "word": "more",
+   "line": 7,
+   "start": 37.78,
+   "end": 38.02
+  },
+  {
+   "word": "how",
+   "line": 7,
+   "start": 38.02,
+   "end": 38.2
+  },
+  {
+   "word": "it",
+   "line": 7,
+   "start": 38.2,
+   "end": 38.34
+  },
+  {
+   "word": "works.",
+   "line": 7,
+   "start": 38.34,
+   "end": 38.84
+  }
+ ]
+}

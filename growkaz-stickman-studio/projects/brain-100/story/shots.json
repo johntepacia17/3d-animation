@@ -1,0 +1,23 @@
+{
+ "title": "What If You Used 100 Percent of Your Brain",
+ "duration": 46.7,
+ "note": "Picture is rendered in Remotion + Three.js (src/brain). This file only drives the music/SFX mix (audio/mix.py).",
+ "shots": [
+  {"id": "s001", "start": 0.0, "end": 5.5, "line": "What if you could use 100% of your brain? Movies say you'd become a genius.", "scene": "Particle brain orbit, 10% patch glows gold; 100%? / GENIUS?", "sfx": [{"at": 0.92, "name": "shimmer", "gain": -12}, {"at": 4.66, "name": "pop", "gain": -10}], "amb": {"name": "hum", "gain": -32}},
+  {"id": "s002", "start": 5.5, "end": 9.8, "line": "But here's the twist. You already use almost all of it.", "scene": "The whole brain lights up; YOU ALREADY / USE ALMOST ALL", "sfx": [{"at": 0.6, "name": "riser", "gain": -12}, {"at": 2.7, "name": "ding", "gain": -10}], "amb": {"name": "hum", "gain": -32}},
+  {"id": "s003", "start": 9.8, "end": 12.6, "line": "The \"ten percent\" idea is a myth.", "scene": "10% struck out, the gold patch shatters into red particles; MYTH", "sfx": [{"at": 0.26, "name": "pop", "gain": -10}, {"at": 1.88, "name": "impact", "gain": -8}]},
+  {"id": "s004", "start": 12.6, "end": 18.9, "line": "Brain scans show activity across virtually the whole brain over the course of a day. Even while you sleep.", "scene": "Scan plane sweeps; vision / movement / memory / planning light in turn; brain turns blue: EVEN ASLEEP", "sfx": [{"at": 0.3, "name": "hum", "gain": -16}, {"at": 0.9, "name": "blip", "gain": -12}, {"at": 2.0, "name": "blip", "gain": -12}, {"at": 3.1, "name": "blip", "gain": -12}, {"at": 4.2, "name": "blip", "gain": -12}, {"at": 5.52, "name": "shimmer", "gain": -12}]},
+  {"id": "s005", "start": 18.9, "end": 22.2, "line": "Your brain holds about eighty-six billion neurons.", "scene": "Fly-through of a glowing neuron network; 86 BILLION / NEURONS", "sfx": [{"at": 0.1, "name": "whoosh", "gain": -10}, {"at": 1.12, "name": "counter", "gain": -12}, {"at": 2.2, "name": "pop", "gain": -10}]},
+  {"id": "s006", "start": 22.2, "end": 27.3, "line": "It's only two percent of your body weight, but it burns around twenty percent of your energy.", "scene": "Translucent body with a gold brain; bars BODY WEIGHT 2% / ENERGY USE ~20%", "sfx": [{"at": 0.46, "name": "blip", "gain": -10}, {"at": 3.02, "name": "powerup", "gain": -10}]},
+  {"id": "s007", "start": 27.3, "end": 33.95, "line": "So what if every neuron fired at once? That wouldn't make you a genius. It would look more like a seizure.", "scene": "Calm network, then every neuron flares white on 'fired'; shaking, static; ALL AT ONCE? / NOT GENIUS / SEIZURE", "sfx": [{"at": 0.3, "name": "riser", "gain": -10}, {"at": 1.74, "name": "impact", "gain": -6}, {"at": 1.8, "name": "glitch", "gain": -10}, {"at": 5.92, "name": "stinger", "gain": -10}]},
+  {"id": "s008", "start": 33.95, "end": 37.5, "line": "Too much signal, and no pattern to carry any meaning.", "scene": "Chaotic random flicker, no structure; TOO MUCH SIGNAL / NO PATTERN", "sfx": [{"at": 0.2, "name": "glitch", "gain": -12}, {"at": 1.0, "name": "glitch", "gain": -14}, {"at": 1.67, "name": "hit", "gain": -10}]},
+  {"id": "s009", "start": 37.5, "end": 43.35, "line": "The brain's real power isn't how much is active. It's which parts fire, and when.", "scene": "Dim calm network; a gold pulse travels a precise path; REAL POWER / WHICH PARTS / AND WHEN", "sfx": [{"at": 0.4, "name": "blip", "gain": -14}, {"at": 0.96, "name": "pop", "gain": -10}, {"at": 3.44, "name": "pop", "gain": -10}, {"at": 5.0, "name": "kick", "gain": -8}, {"at": 5.02, "name": "ding", "gain": -10}]},
+  {"id": "s010", "start": 43.35, "end": 46.7, "line": "Follow for more what-ifs.", "scene": "End card over the glowing brain: FOLLOW FOR MORE WHAT-IFS, Subscribe", "sfx": [{"at": 0.5, "name": "pop", "gain": -12}]}
+ ],
+ "music": [
+  {"start": 0, "end": 12.6, "mood": "mystery", "intensity": 0.4},
+  {"start": 12.6, "end": 27.3, "mood": "wonder", "intensity": 0.45},
+  {"start": 27.3, "end": 37.5, "mood": "tension", "intensity": 0.6},
+  {"start": 37.5, "end": 46.7, "mood": "hopeful", "intensity": 0.45}
+ ]
+}

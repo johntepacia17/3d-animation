@@ -1,0 +1,635 @@
+{
+ "source": "whisper:small.en+script",
+ "words": [
+  {
+   "word": "What",
+   "start": 0.0,
+   "end": 0.24
+  },
+  {
+   "word": "if",
+   "start": 0.24,
+   "end": 0.36
+  },
+  {
+   "word": "you",
+   "start": 0.36,
+   "end": 0.48
+  },
+  {
+   "word": "could",
+   "start": 0.48,
+   "end": 0.64
+  },
+  {
+   "word": "use",
+   "start": 0.64,
+   "end": 0.92
+  },
+  {
+   "word": "100%",
+   "start": 0.92,
+   "end": 1.66
+  },
+  {
+   "word": "of",
+   "start": 2.16,
+   "end": 2.34
+  },
+  {
+   "word": "your",
+   "start": 2.34,
+   "end": 2.5
+  },
+  {
+   "word": "brain?",
+   "start": 2.5,
+   "end": 2.86
+  },
+  {
+   "word": "Movies",
+   "start": 3.8,
+   "end": 3.8
+  },
+  {
+   "word": "say",
+   "start": 3.8,
+   "end": 4.04
+  },
+  {
+   "word": "you'd",
+   "start": 4.04,
+   "end": 4.26
+  },
+  {
+   "word": "become",
+   "start": 4.26,
+   "end": 4.48
+  },
+  {
+   "word": "a",
+   "start": 4.48,
+   "end": 4.66
+  },
+  {
+   "word": "genius.",
+   "start": 4.66,
+   "end": 5.0
+  },
+  {
+   "word": "But",
+   "start": 5.64,
+   "end": 5.82
+  },
+  {
+   "word": "here's",
+   "start": 5.82,
+   "end": 6.08
+  },
+  {
+   "word": "the",
+   "start": 6.08,
+   "end": 6.24
+  },
+  {
+   "word": "twist.",
+   "start": 6.24,
+   "end": 6.54
+  },
+  {
+   "word": "You",
+   "start": 7.1,
+   "end": 7.26
+  },
+  {
+   "word": "already",
+   "start": 7.26,
+   "end": 7.66
+  },
+  {
+   "word": "use",
+   "start": 7.66,
+   "end": 8.2
+  },
+  {
+   "word": "almost",
+   "start": 8.2,
+   "end": 8.64
+  },
+  {
+   "word": "all",
+   "start": 8.64,
+   "end": 9.04
+  },
+  {
+   "word": "of",
+   "start": 9.04,
+   "end": 9.22
+  },
+  {
+   "word": "it.",
+   "start": 9.22,
+   "end": 9.42
+  },
+  {
+   "word": "The",
+   "start": 9.92,
+   "end": 10.06
+  },
+  {
+   "word": "\"ten",
+   "start": 10.06,
+   "end": 10.4
+  },
+  {
+   "word": "percent\"",
+   "start": 10.4,
+   "end": 10.74
+  },
+  {
+   "word": "idea",
+   "start": 10.74,
+   "end": 11.16
+  },
+  {
+   "word": "is",
+   "start": 11.16,
+   "end": 11.5
+  },
+  {
+   "word": "a",
+   "start": 11.5,
+   "end": 11.68
+  },
+  {
+   "word": "myth.",
+   "start": 11.68,
+   "end": 11.98
+  },
+  {
+   "word": "Brain",
+   "start": 12.72,
+   "end": 12.78
+  },
+  {
+   "word": "scans",
+   "start": 12.78,
+   "end": 13.14
+  },
+  {
+   "word": "show",
+   "start": 13.14,
+   "end": 13.48
+  },
+  {
+   "word": "activity",
+   "start": 13.48,
+   "end": 13.96
+  },
+  {
+   "word": "across",
+   "start": 13.96,
+   "end": 14.32
+  },
+  {
+   "word": "virtually",
+   "start": 14.32,
+   "end": 14.82
+  },
+  {
+   "word": "the",
+   "start": 14.82,
+   "end": 15.1
+  },
+  {
+   "word": "whole",
+   "start": 15.1,
+   "end": 15.42
+  },
+  {
+   "word": "brain",
+   "start": 15.42,
+   "end": 15.86
+  },
+  {
+   "word": "over",
+   "start": 15.86,
+   "end": 16.12
+  },
+  {
+   "word": "the",
+   "start": 16.12,
+   "end": 16.26
+  },
+  {
+   "word": "course",
+   "start": 16.26,
+   "end": 16.46
+  },
+  {
+   "word": "of",
+   "start": 16.46,
+   "end": 16.64
+  },
+  {
+   "word": "a",
+   "start": 16.64,
+   "end": 16.76
+  },
+  {
+   "word": "day.",
+   "start": 16.76,
+   "end": 17.0
+  },
+  {
+   "word": "Even",
+   "start": 17.48,
+   "end": 17.72
+  },
+  {
+   "word": "while",
+   "start": 17.72,
+   "end": 17.9
+  },
+  {
+   "word": "you",
+   "start": 17.9,
+   "end": 18.12
+  },
+  {
+   "word": "sleep.",
+   "start": 18.12,
+   "end": 18.44
+  },
+  {
+   "word": "Your",
+   "start": 19.04,
+   "end": 19.18
+  },
+  {
+   "word": "brain",
+   "start": 19.18,
+   "end": 19.44
+  },
+  {
+   "word": "holds",
+   "start": 19.44,
+   "end": 19.76
+  },
+  {
+   "word": "about",
+   "start": 19.76,
+   "end": 20.02
+  },
+  {
+   "word": "eighty-six",
+   "start": 20.02,
+   "end": 20.62
+  },
+  {
+   "word": "billion",
+   "start": 20.62,
+   "end": 21.1
+  },
+  {
+   "word": "neurons.",
+   "start": 21.1,
+   "end": 21.74
+  },
+  {
+   "word": "It's",
+   "start": 22.3,
+   "end": 22.48
+  },
+  {
+   "word": "only",
+   "start": 22.48,
+   "end": 22.66
+  },
+  {
+   "word": "two",
+   "start": 22.66,
+   "end": 22.93
+  },
+  {
+   "word": "percent",
+   "start": 22.93,
+   "end": 23.2
+  },
+  {
+   "word": "of",
+   "start": 23.2,
+   "end": 23.34
+  },
+  {
+   "word": "your",
+   "start": 23.34,
+   "end": 23.46
+  },
+  {
+   "word": "body",
+   "start": 23.46,
+   "end": 23.74
+  },
+  {
+   "word": "weight,",
+   "start": 23.74,
+   "end": 24.04
+  },
+  {
+   "word": "but",
+   "start": 24.04,
+   "end": 24.46
+  },
+  {
+   "word": "it",
+   "start": 24.46,
+   "end": 24.6
+  },
+  {
+   "word": "burns",
+   "start": 24.6,
+   "end": 24.88
+  },
+  {
+   "word": "around",
+   "start": 24.88,
+   "end": 25.22
+  },
+  {
+   "word": "twenty",
+   "start": 25.22,
+   "end": 25.61
+  },
+  {
+   "word": "percent",
+   "start": 25.61,
+   "end": 26.0
+  },
+  {
+   "word": "of",
+   "start": 26.0,
+   "end": 26.22
+  },
+  {
+   "word": "your",
+   "start": 26.22,
+   "end": 26.34
+  },
+  {
+   "word": "energy.",
+   "start": 26.34,
+   "end": 26.74
+  },
+  {
+   "word": "So",
+   "start": 27.42,
+   "end": 27.62
+  },
+  {
+   "word": "what",
+   "start": 27.62,
+   "end": 27.98
+  },
+  {
+   "word": "if",
+   "start": 27.98,
+   "end": 28.12
+  },
+  {
+   "word": "every",
+   "start": 28.12,
+   "end": 28.58
+  },
+  {
+   "word": "neuron",
+   "start": 28.58,
+   "end": 29.04
+  },
+  {
+   "word": "fired",
+   "start": 29.04,
+   "end": 29.48
+  },
+  {
+   "word": "at",
+   "start": 29.48,
+   "end": 29.68
+  },
+  {
+   "word": "once?",
+   "start": 29.68,
+   "end": 30.02
+  },
+  {
+   "word": "That",
+   "start": 30.72,
+   "end": 30.82
+  },
+  {
+   "word": "wouldn't",
+   "start": 30.82,
+   "end": 31.08
+  },
+  {
+   "word": "make",
+   "start": 31.08,
+   "end": 31.22
+  },
+  {
+   "word": "you",
+   "start": 31.22,
+   "end": 31.38
+  },
+  {
+   "word": "a",
+   "start": 31.38,
+   "end": 31.5
+  },
+  {
+   "word": "genius.",
+   "start": 31.5,
+   "end": 31.78
+  },
+  {
+   "word": "It",
+   "start": 32.38,
+   "end": 32.46
+  },
+  {
+   "word": "would",
+   "start": 32.46,
+   "end": 32.56
+  },
+  {
+   "word": "look",
+   "start": 32.56,
+   "end": 32.72
+  },
+  {
+   "word": "more",
+   "start": 32.72,
+   "end": 32.92
+  },
+  {
+   "word": "like",
+   "start": 32.92,
+   "end": 33.1
+  },
+  {
+   "word": "a",
+   "start": 33.1,
+   "end": 33.22
+  },
+  {
+   "word": "seizure.",
+   "start": 33.22,
+   "end": 33.66
+  },
+  {
+   "word": "Too",
+   "start": 34.2,
+   "end": 34.36
+  },
+  {
+   "word": "much",
+   "start": 34.36,
+   "end": 34.58
+  },
+  {
+   "word": "signal,",
+   "start": 34.58,
+   "end": 34.94
+  },
+  {
+   "word": "and",
+   "start": 35.26,
+   "end": 35.38
+  },
+  {
+   "word": "no",
+   "start": 35.38,
+   "end": 35.62
+  },
+  {
+   "word": "pattern",
+   "start": 35.62,
+   "end": 35.94
+  },
+  {
+   "word": "to",
+   "start": 35.94,
+   "end": 36.2
+  },
+  {
+   "word": "carry",
+   "start": 36.2,
+   "end": 36.42
+  },
+  {
+   "word": "any",
+   "start": 36.42,
+   "end": 36.66
+  },
+  {
+   "word": "meaning.",
+   "start": 36.66,
+   "end": 37.0
+  },
+  {
+   "word": "The",
+   "start": 37.68,
+   "end": 37.78
+  },
+  {
+   "word": "brain's",
+   "start": 37.78,
+   "end": 38.2
+  },
+  {
+   "word": "real",
+   "start": 38.2,
+   "end": 38.46
+  },
+  {
+   "word": "power",
+   "start": 38.46,
+   "end": 38.92
+  },
+  {
+   "word": "isn't",
+   "start": 38.92,
+   "end": 39.28
+  },
+  {
+   "word": "how",
+   "start": 39.28,
+   "end": 39.46
+  },
+  {
+   "word": "much",
+   "start": 39.46,
+   "end": 39.64
+  },
+  {
+   "word": "is",
+   "start": 39.64,
+   "end": 39.8
+  },
+  {
+   "word": "active.",
+   "start": 39.8,
+   "end": 40.28
+  },
+  {
+   "word": "It's",
+   "start": 40.62,
+   "end": 40.94
+  },
+  {
+   "word": "which",
+   "start": 40.94,
+   "end": 41.14
+  },
+  {
+   "word": "parts",
+   "start": 41.14,
+   "end": 41.5
+  },
+  {
+   "word": "fire,",
+   "start": 41.5,
+   "end": 41.94
+  },
+  {
+   "word": "and",
+   "start": 41.94,
+   "end": 42.52
+  },
+  {
+   "word": "when.",
+   "start": 42.52,
+   "end": 42.88
+  },
+  {
+   "word": "Follow",
+   "start": 43.54,
+   "end": 43.84
+  },
+  {
+   "word": "for",
+   "start": 43.84,
+   "end": 44.06
+  },
+  {
+   "word": "more",
+   "start": 44.06,
+   "end": 44.28
+  },
+  {
+   "word": "what-ifs.",
+   "start": 44.28,
+   "end": 45.0
+  }
+ ]
+}

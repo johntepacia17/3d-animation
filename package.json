@@ -1,0 +1,40 @@
+{
+    "name":  "3d-animations",
+    "version":  "1.0.0",
+    "description":  "",
+    "main":  "src/index.ts",
+    "scripts":  {
+                    "studio":  "remotion studio src/index.ts",
+                    "render":  "remotion render src/index.ts Scene out/video.mp4",
+                    "still":  "remotion still src/index.ts Scene out/frame.png",
+                    "transcribe":  "node scripts/transcribe.mjs",
+                    "typecheck":  "tsc --noEmit"
+                },
+    "keywords":  [
+
+                 ],
+    "author":  "",
+    "license":  "ISC",
+    "type":  "commonjs",
+    "dependencies":  {
+                         "@react-three/drei":  "^10.7.9",
+                         "@react-three/fiber":  "^9.8.2",
+                         "@remotion/captions":  "4.0.545",
+                         "@remotion/cli":  "4.0.545",
+                         "@remotion/google-fonts":  "4.0.545",
+                         "@remotion/install-whisper-cpp":  "4.0.545",
+                         "@remotion/media":  "4.0.545",
+                         "@remotion/media-utils":  "4.0.545",
+                         "@remotion/three":  "4.0.545",
+                         "react":  "^19.3.1",
+                         "react-dom":  "^19.3.1",
+                         "remotion":  "4.0.545",
+                         "three":  "^0.187.0"
+                     },
+    "devDependencies":  {
+                            "@types/react":  "^19.3.0",
+                            "@types/react-dom":  "^19.3.0",
+                            "@types/three":  "^0.187.0",
+                            "typescript":  "^7.0.2"
+                        }
+}

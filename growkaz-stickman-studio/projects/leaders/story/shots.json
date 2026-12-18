@@ -1,0 +1,32 @@
+{
+ "title": "What If Every World Leader Worked Only for the People",
+ "duration": 64.0,
+ "note": "Picture is rendered in Remotion + Three.js (src/leaders). This file only drives the music/SFX mix (audio/mix.py).",
+ "shots": [
+  {"id": "s001", "start": 0.0, "end": 5.2, "line": "Imagine waking up tomorrow, and every world leader works only for the people.", "scene": "Waking up; phone buzzes with PUBLIC FIRST", "sfx": [{"at": 3.5, "name": "phonebuzz", "gain": -12}, {"at": 4.44, "name": "pop", "gain": -10}], "amb": {"name": "roomtone", "gain": -30}},
+  {"id": "s002", "start": 5.2, "end": 9.3, "line": "No bribes. No scandals. No power grabs.", "scene": "Round table: bribe, scandal and crown are pushed back", "sfx": [{"at": 0.28, "name": "swish", "gain": -10}, {"at": 0.6, "name": "hit", "gain": -12}, {"at": 1.26, "name": "swish", "gain": -10}, {"at": 1.6, "name": "hit", "gain": -12}, {"at": 2.7, "name": "swish", "gain": -10}, {"at": 3.0, "name": "hit", "gain": -10}]},
+  {"id": "s003", "start": 9.3, "end": 12.3, "line": "Day one, the money stops leaking.", "scene": "DAY 1; pipe leaks then seals", "sfx": [{"at": 0.14, "name": "pop", "gain": -10}, {"at": 1.34, "name": "ding", "gain": -8}]},
+  {"id": "s004", "start": 12.3, "end": 16.4, "line": "Estimates suggest corruption costs the world trillions of dollars a year.", "scene": "Heavy leak, TRILLIONS EVERY YEAR", "sfx": [{"at": 0.2, "name": "rain", "gain": -22}, {"at": 2.26, "name": "impact", "gain": -10}, {"at": 3.5, "name": "pop", "gain": -10}]},
+  {"id": "s005", "start": 16.4, "end": 20.7, "line": "Now it flows into hospitals, schools and clean water.", "scene": "Coins flow to hospital, school, water tower", "sfx": [{"at": 0.4, "name": "shimmer", "gain": -12}, {"at": 1.22, "name": "pop", "gain": -8}, {"at": 2.12, "name": "pop", "gain": -8}, {"at": 3.18, "name": "ding", "gain": -8}]},
+  {"id": "s006", "start": 20.7, "end": 23.4, "line": "Month one, trust returns.", "scene": "MONTH 1; street windows light up", "sfx": [{"at": 0.18, "name": "pop", "gain": -10}, {"at": 1.34, "name": "shimmer", "gain": -12}], "amb": {"name": "city", "gain": -30}},
+  {"id": "s007", "start": 23.4, "end": 26.7, "line": "Studies link trust in government to people following public rules", "scene": "Everyone waits for the green signal and crosses together", "sfx": [{"at": 2.14, "name": "blip", "gain": -10}], "amb": {"name": "city", "gain": -30}},
+  {"id": "s008", "start": 26.7, "end": 29.0, "line": "and cooperating in a crisis.", "scene": "A box is passed hand to hand", "sfx": [{"at": 0.5, "name": "whoosh", "gain": -14}, {"at": 1.0, "name": "whoosh", "gain": -14}, {"at": 1.5, "name": "whoosh", "gain": -14}], "amb": {"name": "city", "gain": -30}},
+  {"id": "s009", "start": 29.0, "end": 32.1, "line": "Year one, the big problems.", "scene": "YEAR 1; globe above the world table", "sfx": [{"at": 0.16, "name": "pop", "gain": -10}, {"at": 1.94, "name": "stinger", "gain": -12}]},
+  {"id": "s010", "start": 32.1, "end": 35.0, "line": "Climate. Pandemics. Nuclear risk.", "scene": "Storm, virus and warning icons orbit the globe", "sfx": [{"at": 0.18, "name": "thunder", "gain": -16}, {"at": 0.84, "name": "pop", "gain": -10}, {"at": 1.76, "name": "hit", "gain": -10}]},
+  {"id": "s011", "start": 35.0, "end": 40.4, "line": "No country can solve them alone, but now everyone actually shows up to the table.", "scene": "Leaders arrive and surround the table; threats shrink", "sfx": [{"at": 0.2, "name": "footstep", "gain": -18}, {"at": 0.7, "name": "footstep", "gain": -18}, {"at": 1.2, "name": "footstep", "gain": -18}, {"at": 3.6, "name": "shimmer", "gain": -12}]},
+  {"id": "s012", "start": 40.4, "end": 43.6, "line": "But here's the twist. They'd still argue.", "scene": "The light splits into colors; threads pull in different directions", "sfx": [{"at": 0.6, "name": "riser", "gain": -12}, {"at": 2.0, "name": "glitch", "gain": -12}]},
+  {"id": "s013", "start": 43.6, "end": 48.2, "line": "Jobs or the environment? Freedom or safety? Who pays first?", "scene": "YOU turns to look at each side as the questions land", "sfx": [{"at": 0.2, "name": "pop", "gain": -10}, {"at": 1.74, "name": "pop", "gain": -10}, {"at": 3.32, "name": "pop", "gain": -10}]},
+  {"id": "s014", "start": 48.2, "end": 50.2, "line": "Good people disagree too.", "scene": "Same ring, shrugs and pointing", "sfx": [{"at": 0.16, "name": "hit", "gain": -12}]},
+  {"id": "s015", "start": 50.2, "end": 53.1, "line": "So the real upgrade isn't perfect leaders.", "scene": "A leader on a pedestal slips", "sfx": [{"at": 1.72, "name": "hit", "gain": -10}]},
+  {"id": "s016", "start": 53.1, "end": 58.0, "line": "It's strong systems. Courts. A free press. Open records.", "scene": "Three pillars rise: scales, newspaper, open book; a platform settles on top", "sfx": [{"at": 0.4, "name": "powerup", "gain": -12}, {"at": 1.34, "name": "impact", "gain": -10}, {"at": 2.5, "name": "impact", "gain": -10}, {"at": 3.7, "name": "impact", "gain": -10}]},
+  {"id": "s017", "start": 58.0, "end": 60.8, "line": "Rules that work even when people fail.", "scene": "A figure stumbles on the platform; it stays level", "sfx": [{"at": 1.4, "name": "hit", "gain": -12}, {"at": 2.2, "name": "ding", "gain": -8}]},
+  {"id": "s018", "start": 60.8, "end": 64.0, "line": "Follow for more what-ifs.", "scene": "Sunset wave; Follow card", "sfx": [{"at": 0.5, "name": "pop", "gain": -12}]}
+ ],
+ "music": [
+  {"start": 0, "end": 9.3, "mood": "tension", "intensity": 0.4},
+  {"start": 9.3, "end": 29.0, "mood": "hopeful", "intensity": 0.45},
+  {"start": 29.0, "end": 40.4, "mood": "wonder", "intensity": 0.5},
+  {"start": 40.4, "end": 53.1, "mood": "mystery", "intensity": 0.5},
+  {"start": 53.1, "end": 64.0, "mood": "triumph", "intensity": 0.45}
+ ]
+}

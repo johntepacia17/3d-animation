@@ -1,0 +1,122 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "speechStart": 0.0,
+  "speechEnd": 5.32,
+  "text": "At the equator, you're already moving at about 1,670 kilometers an hour.",
+  "end": 5.91
+ },
+ {
+  "i": 1,
+  "start": 5.91,
+  "speechStart": 6.06,
+  "speechEnd": 8.46,
+  "text": "Now imagine Earth spinning twice as fast.",
+  "end": 8.95
+ },
+ {
+  "i": 2,
+  "start": 8.95,
+  "speechStart": 9.1,
+  "speechEnd": 11.16,
+  "text": "Your day would shrink to twelve hours.",
+  "end": 11.65
+ },
+ {
+  "i": 3,
+  "start": 11.65,
+  "speechStart": 11.8,
+  "speechEnd": 13.36,
+  "text": "Six of light, six of dark.",
+  "end": 13.81
+ },
+ {
+  "i": 4,
+  "start": 13.81,
+  "speechStart": 13.96,
+  "speechEnd": 18.52,
+  "text": "The sun would race across the sky, rising and setting in just six hours.",
+  "end": 18.99
+ },
+ {
+  "i": 5,
+  "start": 18.99,
+  "speechStart": 19.14,
+  "speechEnd": 21.68,
+  "text": "A year would stretch to about seven hundred days.",
+  "end": 22.29
+ },
+ {
+  "i": 6,
+  "start": 22.29,
+  "speechStart": 22.44,
+  "speechEnd": 23.86,
+  "text": "First, you'd feel lighter.",
+  "end": 24.49
+ },
+ {
+  "i": 7,
+  "start": 24.49,
+  "speechStart": 24.64,
+  "speechEnd": 29.0,
+  "text": "Spinning flings things outward, so at the equator you'd weigh about one percent less.",
+  "end": 29.47
+ },
+ {
+  "i": 8,
+  "start": 29.47,
+  "speechStart": 29.62,
+  "speechEnd": 31.26,
+  "text": "Then the oceans would move.",
+  "end": 31.87
+ },
+ {
+  "i": 9,
+  "start": 31.87,
+  "speechStart": 32.02,
+  "speechEnd": 35.54,
+  "text": "Water gets pushed toward the equator, so seas would rise there",
+  "end": 35.39
+ },
+ {
+  "i": 10,
+  "start": 35.39,
+  "speechStart": 35.54,
+  "speechEnd": 40.14,
+  "text": "and pull back near the poles, exposing brand-new land. And the weather?",
+  "end": 40.51
+ },
+ {
+  "i": 11,
+  "start": 40.51,
+  "speechStart": 40.66,
+  "speechEnd": 45.38,
+  "text": "The Coriolis effect, the force that twists winds into hurricanes, would double.",
+  "end": 46.13
+ },
+ {
+  "i": 12,
+  "start": 46.13,
+  "speechStart": 46.28,
+  "speechEnd": 49.04,
+  "text": "Storm patterns would be rewritten. Earth wouldn't break.",
+  "end": 49.37
+ },
+ {
+  "i": 13,
+  "start": 49.37,
+  "speechStart": 49.52,
+  "speechEnd": 53.64,
+  "text": "But days, weight and weather would all feel like a different planet.",
+  "end": 54.13
+ },
+ {
+  "i": 14,
+  "start": 54.13,
+  "speechStart": 54.28,
+  "speechEnd": 55.78,
+  "text": "Follow for more what-ifs.",
+  "end": 57.28
+ }
+]

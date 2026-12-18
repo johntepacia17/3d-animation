@@ -1,0 +1,655 @@
+{
+ "source": "whisper:small.en+script",
+ "words": [
+  {
+   "word": "They",
+   "start": 0.0,
+   "end": 0.2
+  },
+  {
+   "word": "text",
+   "start": 0.2,
+   "end": 0.52
+  },
+  {
+   "word": "you",
+   "start": 0.52,
+   "end": 0.78
+  },
+  {
+   "word": "just",
+   "start": 0.78,
+   "end": 1.14
+  },
+  {
+   "word": "enough",
+   "start": 1.14,
+   "end": 1.5
+  },
+  {
+   "word": "to",
+   "start": 1.5,
+   "end": 1.7
+  },
+  {
+   "word": "keep",
+   "start": 1.7,
+   "end": 1.86
+  },
+  {
+   "word": "you",
+   "start": 1.86,
+   "end": 2.06
+  },
+  {
+   "word": "hoping.",
+   "start": 2.06,
+   "end": 2.44
+  },
+  {
+   "word": "Never",
+   "start": 3.18,
+   "end": 3.3
+  },
+  {
+   "word": "enough",
+   "start": 3.3,
+   "end": 3.6
+  },
+  {
+   "word": "to",
+   "start": 3.6,
+   "end": 3.84
+  },
+  {
+   "word": "actually",
+   "start": 3.84,
+   "end": 4.16
+  },
+  {
+   "word": "show",
+   "start": 4.16,
+   "end": 4.46
+  },
+  {
+   "word": "up.",
+   "start": 4.46,
+   "end": 4.86
+  },
+  {
+   "word": "There's",
+   "start": 5.4,
+   "end": 5.54
+  },
+  {
+   "word": "a",
+   "start": 5.54,
+   "end": 5.64
+  },
+  {
+   "word": "name",
+   "start": 5.64,
+   "end": 5.78
+  },
+  {
+   "word": "for",
+   "start": 5.78,
+   "end": 6.0
+  },
+  {
+   "word": "this.",
+   "start": 6.0,
+   "end": 6.3
+  },
+  {
+   "word": "It's",
+   "start": 6.7,
+   "end": 6.88
+  },
+  {
+   "word": "called",
+   "start": 6.88,
+   "end": 7.18
+  },
+  {
+   "word": "breadcrumbing.",
+   "start": 7.18,
+   "end": 8.12
+  },
+  {
+   "word": "And",
+   "start": 8.72,
+   "end": 8.82
+  },
+  {
+   "word": "once",
+   "start": 8.82,
+   "end": 9.02
+  },
+  {
+   "word": "you",
+   "start": 9.02,
+   "end": 9.22
+  },
+  {
+   "word": "see",
+   "start": 9.22,
+   "end": 9.42
+  },
+  {
+   "word": "it,",
+   "start": 9.42,
+   "end": 9.68
+  },
+  {
+   "word": "you'll",
+   "start": 9.9,
+   "end": 10.06
+  },
+  {
+   "word": "spot",
+   "start": 10.06,
+   "end": 10.32
+  },
+  {
+   "word": "it",
+   "start": 10.32,
+   "end": 10.56
+  },
+  {
+   "word": "everywhere.",
+   "start": 10.56,
+   "end": 11.1
+  },
+  {
+   "word": "A",
+   "start": 11.78,
+   "end": 11.88
+  },
+  {
+   "word": "like",
+   "start": 11.88,
+   "end": 12.12
+  },
+  {
+   "word": "on",
+   "start": 12.12,
+   "end": 12.32
+  },
+  {
+   "word": "your",
+   "start": 12.32,
+   "end": 12.46
+  },
+  {
+   "word": "story.",
+   "start": 12.46,
+   "end": 12.9
+  },
+  {
+   "word": "A",
+   "start": 13.48,
+   "end": 13.58
+  },
+  {
+   "word": "\"hey",
+   "start": 13.58,
+   "end": 13.98
+  },
+  {
+   "word": "stranger\"",
+   "start": 13.98,
+   "end": 14.4
+  },
+  {
+   "word": "at",
+   "start": 14.4,
+   "end": 14.92
+  },
+  {
+   "word": "midnight.",
+   "start": 14.92,
+   "end": 15.32
+  },
+  {
+   "word": "A",
+   "start": 15.82,
+   "end": 15.96
+  },
+  {
+   "word": "plan",
+   "start": 15.96,
+   "end": 16.32
+  },
+  {
+   "word": "that",
+   "start": 16.32,
+   "end": 16.58
+  },
+  {
+   "word": "never",
+   "start": 16.58,
+   "end": 16.82
+  },
+  {
+   "word": "happens.",
+   "start": 16.82,
+   "end": 17.36
+  },
+  {
+   "word": "Small",
+   "start": 18.12,
+   "end": 18.36
+  },
+  {
+   "word": "crumbs",
+   "start": 18.36,
+   "end": 18.82
+  },
+  {
+   "word": "of",
+   "start": 18.82,
+   "end": 18.96
+  },
+  {
+   "word": "attention,",
+   "start": 18.96,
+   "end": 19.44
+  },
+  {
+   "word": "scattered",
+   "start": 19.74,
+   "end": 20.12
+  },
+  {
+   "word": "just",
+   "start": 20.12,
+   "end": 20.52
+  },
+  {
+   "word": "often",
+   "start": 20.52,
+   "end": 20.92
+  },
+  {
+   "word": "enough",
+   "start": 20.92,
+   "end": 21.16
+  },
+  {
+   "word": "to",
+   "start": 21.16,
+   "end": 21.36
+  },
+  {
+   "word": "keep",
+   "start": 21.36,
+   "end": 21.52
+  },
+  {
+   "word": "you",
+   "start": 21.52,
+   "end": 21.74
+  },
+  {
+   "word": "following",
+   "start": 21.74,
+   "end": 22.12
+  },
+  {
+   "word": "the",
+   "start": 22.12,
+   "end": 22.36
+  },
+  {
+   "word": "trail.",
+   "start": 22.36,
+   "end": 22.64
+  },
+  {
+   "word": "Why",
+   "start": 23.3,
+   "end": 23.5
+  },
+  {
+   "word": "does",
+   "start": 23.5,
+   "end": 23.64
+  },
+  {
+   "word": "it",
+   "start": 23.64,
+   "end": 23.78
+  },
+  {
+   "word": "work?",
+   "start": 23.78,
+   "end": 24.08
+  },
+  {
+   "word": "Because",
+   "start": 24.6,
+   "end": 24.86
+  },
+  {
+   "word": "unpredictable",
+   "start": 24.86,
+   "end": 25.5
+  },
+  {
+   "word": "rewards",
+   "start": 25.5,
+   "end": 26.22
+  },
+  {
+   "word": "are",
+   "start": 26.22,
+   "end": 26.58
+  },
+  {
+   "word": "powerful.",
+   "start": 26.58,
+   "end": 27.2
+  },
+  {
+   "word": "When",
+   "start": 27.2,
+   "end": 27.86
+  },
+  {
+   "word": "you",
+   "start": 27.86,
+   "end": 28.0
+  },
+  {
+   "word": "never",
+   "start": 28.0,
+   "end": 28.32
+  },
+  {
+   "word": "know",
+   "start": 28.32,
+   "end": 28.56
+  },
+  {
+   "word": "when",
+   "start": 28.56,
+   "end": 28.74
+  },
+  {
+   "word": "the",
+   "start": 28.74,
+   "end": 28.88
+  },
+  {
+   "word": "next",
+   "start": 28.88,
+   "end": 29.1
+  },
+  {
+   "word": "message",
+   "start": 29.1,
+   "end": 29.42
+  },
+  {
+   "word": "is",
+   "start": 29.42,
+   "end": 29.64
+  },
+  {
+   "word": "coming,",
+   "start": 29.64,
+   "end": 29.96
+  },
+  {
+   "word": "your",
+   "start": 30.38,
+   "end": 30.44
+  },
+  {
+   "word": "brain",
+   "start": 30.44,
+   "end": 30.76
+  },
+  {
+   "word": "stays",
+   "start": 30.76,
+   "end": 31.2
+  },
+  {
+   "word": "on",
+   "start": 31.2,
+   "end": 31.46
+  },
+  {
+   "word": "alert,",
+   "start": 31.46,
+   "end": 31.86
+  },
+  {
+   "word": "waiting",
+   "start": 32.2,
+   "end": 32.44
+  },
+  {
+   "word": "for",
+   "start": 32.44,
+   "end": 32.8
+  },
+  {
+   "word": "it.",
+   "start": 32.8,
+   "end": 33.04
+  },
+  {
+   "word": "And",
+   "start": 33.54,
+   "end": 33.62
+  },
+  {
+   "word": "it",
+   "start": 33.62,
+   "end": 33.72
+  },
+  {
+   "word": "costs",
+   "start": 33.72,
+   "end": 34.08
+  },
+  {
+   "word": "you.",
+   "start": 34.08,
+   "end": 34.52
+  },
+  {
+   "word": "One",
+   "start": 35.04,
+   "end": 35.22
+  },
+  {
+   "word": "2020",
+   "start": 35.22,
+   "end": 35.66
+  },
+  {
+   "word": "study",
+   "start": 35.66,
+   "end": 36.18
+  },
+  {
+   "word": "linked",
+   "start": 36.18,
+   "end": 36.54
+  },
+  {
+   "word": "being",
+   "start": 36.54,
+   "end": 36.86
+  },
+  {
+   "word": "breadcrumbed",
+   "start": 36.86,
+   "end": 37.72
+  },
+  {
+   "word": "to",
+   "start": 37.72,
+   "end": 37.84
+  },
+  {
+   "word": "more",
+   "start": 37.84,
+   "end": 38.08
+  },
+  {
+   "word": "loneliness",
+   "start": 38.08,
+   "end": 38.54
+  },
+  {
+   "word": "and",
+   "start": 38.54,
+   "end": 38.92
+  },
+  {
+   "word": "helplessness.",
+   "start": 38.92,
+   "end": 39.8
+  },
+  {
+   "word": "So",
+   "start": 40.26,
+   "end": 40.28
+  },
+  {
+   "word": "here's",
+   "start": 40.28,
+   "end": 40.54
+  },
+  {
+   "word": "the",
+   "start": 40.54,
+   "end": 40.68
+  },
+  {
+   "word": "test.",
+   "start": 40.68,
+   "end": 41.0
+  },
+  {
+   "word": "Don't",
+   "start": 41.56,
+   "end": 41.74
+  },
+  {
+   "word": "count",
+   "start": 41.74,
+   "end": 41.9
+  },
+  {
+   "word": "the",
+   "start": 41.9,
+   "end": 42.08
+  },
+  {
+   "word": "crumbs.",
+   "start": 42.08,
+   "end": 42.52
+  },
+  {
+   "word": "Count",
+   "start": 42.96,
+   "end": 43.06
+  },
+  {
+   "word": "the",
+   "start": 43.06,
+   "end": 43.26
+  },
+  {
+   "word": "meals.",
+   "start": 43.26,
+   "end": 43.66
+  },
+  {
+   "word": "Someone",
+   "start": 44.38,
+   "end": 44.56
+  },
+  {
+   "word": "who",
+   "start": 44.56,
+   "end": 44.78
+  },
+  {
+   "word": "wants",
+   "start": 44.78,
+   "end": 45.04
+  },
+  {
+   "word": "you",
+   "start": 45.04,
+   "end": 45.32
+  },
+  {
+   "word": "doesn't",
+   "start": 45.32,
+   "end": 45.72
+  },
+  {
+   "word": "leave",
+   "start": 45.72,
+   "end": 45.9
+  },
+  {
+   "word": "a",
+   "start": 45.9,
+   "end": 46.04
+  },
+  {
+   "word": "trail.",
+   "start": 46.04,
+   "end": 46.38
+  },
+  {
+   "word": "They",
+   "start": 46.82,
+   "end": 46.92
+  },
+  {
+   "word": "show",
+   "start": 46.92,
+   "end": 47.18
+  },
+  {
+   "word": "up.",
+   "start": 47.18,
+   "end": 47.48
+  },
+  {
+   "word": "Follow",
+   "start": 48.34,
+   "end": 48.34
+  },
+  {
+   "word": "for",
+   "start": 48.34,
+   "end": 48.62
+  },
+  {
+   "word": "more",
+   "start": 48.62,
+   "end": 48.84
+  },
+  {
+   "word": "hidden",
+   "start": 48.84,
+   "end": 49.1
+  },
+  {
+   "word": "psychology.",
+   "start": 49.1,
+   "end": 49.7
+  }
+ ]
+}

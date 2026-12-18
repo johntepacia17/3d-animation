@@ -1,0 +1,690 @@
+{
+ "source": "whisper:small.en+script",
+ "words": [
+  {
+   "word": "At",
+   "start": 0.0,
+   "end": 0.22
+  },
+  {
+   "word": "the",
+   "start": 0.22,
+   "end": 0.38
+  },
+  {
+   "word": "equator,",
+   "start": 0.38,
+   "end": 0.82
+  },
+  {
+   "word": "you're",
+   "start": 1.26,
+   "end": 1.4
+  },
+  {
+   "word": "already",
+   "start": 1.4,
+   "end": 1.74
+  },
+  {
+   "word": "moving",
+   "start": 1.74,
+   "end": 2.06
+  },
+  {
+   "word": "at",
+   "start": 2.06,
+   "end": 2.26
+  },
+  {
+   "word": "about",
+   "start": 2.26,
+   "end": 2.5
+  },
+  {
+   "word": "1,670",
+   "start": 2.5,
+   "end": 4.14
+  },
+  {
+   "word": "kilometers",
+   "start": 4.14,
+   "end": 4.7
+  },
+  {
+   "word": "an",
+   "start": 4.7,
+   "end": 5.04
+  },
+  {
+   "word": "hour.",
+   "start": 5.04,
+   "end": 5.32
+  },
+  {
+   "word": "Now",
+   "start": 6.06,
+   "end": 6.14
+  },
+  {
+   "word": "imagine",
+   "start": 6.14,
+   "end": 6.64
+  },
+  {
+   "word": "Earth",
+   "start": 6.64,
+   "end": 6.98
+  },
+  {
+   "word": "spinning",
+   "start": 6.98,
+   "end": 7.4
+  },
+  {
+   "word": "twice",
+   "start": 7.4,
+   "end": 7.82
+  },
+  {
+   "word": "as",
+   "start": 7.82,
+   "end": 8.12
+  },
+  {
+   "word": "fast.",
+   "start": 8.12,
+   "end": 8.46
+  },
+  {
+   "word": "Your",
+   "start": 9.1,
+   "end": 9.2
+  },
+  {
+   "word": "day",
+   "start": 9.2,
+   "end": 9.46
+  },
+  {
+   "word": "would",
+   "start": 9.46,
+   "end": 9.68
+  },
+  {
+   "word": "shrink",
+   "start": 9.68,
+   "end": 9.92
+  },
+  {
+   "word": "to",
+   "start": 9.92,
+   "end": 10.18
+  },
+  {
+   "word": "twelve",
+   "start": 10.18,
+   "end": 10.62
+  },
+  {
+   "word": "hours.",
+   "start": 10.62,
+   "end": 11.16
+  },
+  {
+   "word": "Six",
+   "start": 11.8,
+   "end": 11.84
+  },
+  {
+   "word": "of",
+   "start": 11.84,
+   "end": 12.02
+  },
+  {
+   "word": "light,",
+   "start": 12.02,
+   "end": 12.3
+  },
+  {
+   "word": "six",
+   "start": 12.78,
+   "end": 12.86
+  },
+  {
+   "word": "of",
+   "start": 12.86,
+   "end": 13.08
+  },
+  {
+   "word": "dark.",
+   "start": 13.08,
+   "end": 13.36
+  },
+  {
+   "word": "The",
+   "start": 13.96,
+   "end": 14.1
+  },
+  {
+   "word": "sun",
+   "start": 14.1,
+   "end": 14.38
+  },
+  {
+   "word": "would",
+   "start": 14.38,
+   "end": 14.6
+  },
+  {
+   "word": "race",
+   "start": 14.6,
+   "end": 14.96
+  },
+  {
+   "word": "across",
+   "start": 14.96,
+   "end": 15.3
+  },
+  {
+   "word": "the",
+   "start": 15.3,
+   "end": 15.56
+  },
+  {
+   "word": "sky,",
+   "start": 15.56,
+   "end": 15.92
+  },
+  {
+   "word": "rising",
+   "start": 16.26,
+   "end": 16.7
+  },
+  {
+   "word": "and",
+   "start": 16.7,
+   "end": 16.96
+  },
+  {
+   "word": "setting",
+   "start": 16.96,
+   "end": 17.28
+  },
+  {
+   "word": "in",
+   "start": 17.28,
+   "end": 17.5
+  },
+  {
+   "word": "just",
+   "start": 17.5,
+   "end": 17.76
+  },
+  {
+   "word": "six",
+   "start": 17.76,
+   "end": 18.08
+  },
+  {
+   "word": "hours.",
+   "start": 18.08,
+   "end": 18.52
+  },
+  {
+   "word": "A",
+   "start": 19.14,
+   "end": 19.26
+  },
+  {
+   "word": "year",
+   "start": 19.26,
+   "end": 19.54
+  },
+  {
+   "word": "would",
+   "start": 19.54,
+   "end": 19.8
+  },
+  {
+   "word": "stretch",
+   "start": 19.8,
+   "end": 20.08
+  },
+  {
+   "word": "to",
+   "start": 20.08,
+   "end": 20.34
+  },
+  {
+   "word": "about",
+   "start": 20.34,
+   "end": 20.58
+  },
+  {
+   "word": "seven",
+   "start": 20.58,
+   "end": 20.82
+  },
+  {
+   "word": "hundred",
+   "start": 20.82,
+   "end": 21.06
+  },
+  {
+   "word": "days.",
+   "start": 21.06,
+   "end": 21.68
+  },
+  {
+   "word": "First,",
+   "start": 22.44,
+   "end": 22.76
+  },
+  {
+   "word": "you'd",
+   "start": 23.04,
+   "end": 23.28
+  },
+  {
+   "word": "feel",
+   "start": 23.28,
+   "end": 23.46
+  },
+  {
+   "word": "lighter.",
+   "start": 23.46,
+   "end": 23.86
+  },
+  {
+   "word": "Spinning",
+   "start": 24.64,
+   "end": 24.8
+  },
+  {
+   "word": "flings",
+   "start": 24.8,
+   "end": 25.28
+  },
+  {
+   "word": "things",
+   "start": 25.28,
+   "end": 25.58
+  },
+  {
+   "word": "outward,",
+   "start": 25.58,
+   "end": 26.08
+  },
+  {
+   "word": "so",
+   "start": 26.4,
+   "end": 26.58
+  },
+  {
+   "word": "at",
+   "start": 26.58,
+   "end": 26.7
+  },
+  {
+   "word": "the",
+   "start": 26.7,
+   "end": 26.84
+  },
+  {
+   "word": "equator",
+   "start": 26.84,
+   "end": 27.26
+  },
+  {
+   "word": "you'd",
+   "start": 27.26,
+   "end": 27.58
+  },
+  {
+   "word": "weigh",
+   "start": 27.58,
+   "end": 27.72
+  },
+  {
+   "word": "about",
+   "start": 27.72,
+   "end": 28.0
+  },
+  {
+   "word": "one",
+   "start": 28.0,
+   "end": 28.33
+  },
+  {
+   "word": "percent",
+   "start": 28.33,
+   "end": 28.66
+  },
+  {
+   "word": "less.",
+   "start": 28.66,
+   "end": 29.0
+  },
+  {
+   "word": "Then",
+   "start": 29.62,
+   "end": 29.94
+  },
+  {
+   "word": "the",
+   "start": 29.94,
+   "end": 30.22
+  },
+  {
+   "word": "oceans",
+   "start": 30.22,
+   "end": 30.62
+  },
+  {
+   "word": "would",
+   "start": 30.62,
+   "end": 30.88
+  },
+  {
+   "word": "move.",
+   "start": 30.88,
+   "end": 31.26
+  },
+  {
+   "word": "Water",
+   "start": 32.02,
+   "end": 32.02
+  },
+  {
+   "word": "gets",
+   "start": 32.02,
+   "end": 32.28
+  },
+  {
+   "word": "pushed",
+   "start": 32.28,
+   "end": 32.7
+  },
+  {
+   "word": "toward",
+   "start": 32.7,
+   "end": 33.06
+  },
+  {
+   "word": "the",
+   "start": 33.06,
+   "end": 33.28
+  },
+  {
+   "word": "equator,",
+   "start": 33.28,
+   "end": 33.74
+  },
+  {
+   "word": "so",
+   "start": 34.0,
+   "end": 34.22
+  },
+  {
+   "word": "seas",
+   "start": 34.22,
+   "end": 34.56
+  },
+  {
+   "word": "would",
+   "start": 34.56,
+   "end": 34.82
+  },
+  {
+   "word": "rise",
+   "start": 34.82,
+   "end": 35.16
+  },
+  {
+   "word": "there",
+   "start": 35.16,
+   "end": 35.54
+  },
+  {
+   "word": "and",
+   "start": 35.54,
+   "end": 35.76
+  },
+  {
+   "word": "pull",
+   "start": 35.76,
+   "end": 36.0
+  },
+  {
+   "word": "back",
+   "start": 36.0,
+   "end": 36.3
+  },
+  {
+   "word": "near",
+   "start": 36.3,
+   "end": 36.52
+  },
+  {
+   "word": "the",
+   "start": 36.52,
+   "end": 36.68
+  },
+  {
+   "word": "poles,",
+   "start": 36.68,
+   "end": 37.14
+  },
+  {
+   "word": "exposing",
+   "start": 37.4,
+   "end": 37.84
+  },
+  {
+   "word": "brand-new",
+   "start": 37.84,
+   "end": 38.64
+  },
+  {
+   "word": "land.",
+   "start": 38.64,
+   "end": 39.1
+  },
+  {
+   "word": "And",
+   "start": 39.66,
+   "end": 39.78
+  },
+  {
+   "word": "the",
+   "start": 39.78,
+   "end": 39.9
+  },
+  {
+   "word": "weather?",
+   "start": 39.9,
+   "end": 40.14
+  },
+  {
+   "word": "The",
+   "start": 40.66,
+   "end": 40.84
+  },
+  {
+   "word": "Coriolis",
+   "start": 40.84,
+   "end": 41.48
+  },
+  {
+   "word": "effect,",
+   "start": 41.48,
+   "end": 41.76
+  },
+  {
+   "word": "the",
+   "start": 42.14,
+   "end": 42.28
+  },
+  {
+   "word": "force",
+   "start": 42.28,
+   "end": 42.5
+  },
+  {
+   "word": "that",
+   "start": 42.5,
+   "end": 42.74
+  },
+  {
+   "word": "twists",
+   "start": 42.74,
+   "end": 43.06
+  },
+  {
+   "word": "winds",
+   "start": 43.06,
+   "end": 43.58
+  },
+  {
+   "word": "into",
+   "start": 43.58,
+   "end": 43.92
+  },
+  {
+   "word": "hurricanes,",
+   "start": 43.92,
+   "end": 44.46
+  },
+  {
+   "word": "would",
+   "start": 44.46,
+   "end": 44.96
+  },
+  {
+   "word": "double.",
+   "start": 44.96,
+   "end": 45.38
+  },
+  {
+   "word": "Storm",
+   "start": 46.28,
+   "end": 46.28
+  },
+  {
+   "word": "patterns",
+   "start": 46.28,
+   "end": 46.7
+  },
+  {
+   "word": "would",
+   "start": 46.7,
+   "end": 46.94
+  },
+  {
+   "word": "be",
+   "start": 46.94,
+   "end": 47.1
+  },
+  {
+   "word": "rewritten.",
+   "start": 47.1,
+   "end": 47.56
+  },
+  {
+   "word": "Earth",
+   "start": 48.22,
+   "end": 48.38
+  },
+  {
+   "word": "wouldn't",
+   "start": 48.38,
+   "end": 48.78
+  },
+  {
+   "word": "break.",
+   "start": 48.78,
+   "end": 49.04
+  },
+  {
+   "word": "But",
+   "start": 49.52,
+   "end": 49.66
+  },
+  {
+   "word": "days,",
+   "start": 49.66,
+   "end": 50.06
+  },
+  {
+   "word": "weight",
+   "start": 50.5,
+   "end": 50.74
+  },
+  {
+   "word": "and",
+   "start": 50.74,
+   "end": 51.06
+  },
+  {
+   "word": "weather",
+   "start": 51.06,
+   "end": 51.42
+  },
+  {
+   "word": "would",
+   "start": 51.42,
+   "end": 51.82
+  },
+  {
+   "word": "all",
+   "start": 51.82,
+   "end": 52.16
+  },
+  {
+   "word": "feel",
+   "start": 52.16,
+   "end": 52.46
+  },
+  {
+   "word": "like",
+   "start": 52.46,
+   "end": 52.7
+  },
+  {
+   "word": "a",
+   "start": 52.7,
+   "end": 52.9
+  },
+  {
+   "word": "different",
+   "start": 52.9,
+   "end": 53.2
+  },
+  {
+   "word": "planet.",
+   "start": 53.2,
+   "end": 53.64
+  },
+  {
+   "word": "Follow",
+   "start": 54.28,
+   "end": 54.48
+  },
+  {
+   "word": "for",
+   "start": 54.48,
+   "end": 54.72
+  },
+  {
+   "word": "more",
+   "start": 54.72,
+   "end": 55.02
+  },
+  {
+   "word": "what-ifs.",
+   "start": 55.02,
+   "end": 55.78
+  }
+ ]
+}

@@ -1,0 +1,877 @@
+[
+  {
+    "text": "How",
+    "startMs": 80,
+    "endMs": 220,
+    "timestampMs": 180,
+    "confidence": 0.868694
+  },
+  {
+    "text": " does",
+    "startMs": 220,
+    "endMs": 520,
+    "timestampMs": 300,
+    "confidence": 0.997868
+  },
+  {
+    "text": " a",
+    "startMs": 520,
+    "endMs": 590,
+    "timestampMs": 440,
+    "confidence": 0.9894
+  },
+  {
+    "text": " jet",
+    "startMs": 590,
+    "endMs": 890,
+    "timestampMs": 680,
+    "confidence": 0.977036
+  },
+  {
+    "text": " engine",
+    "startMs": 890,
+    "endMs": 1380,
+    "timestampMs": 1040,
+    "confidence": 0.995695
+  },
+  {
+    "text": " push",
+    "startMs": 1380,
+    "endMs": 1710,
+    "timestampMs": 1420,
+    "confidence": 0.975515
+  },
+  {
+    "text": " a",
+    "startMs": 1710,
+    "endMs": 1790,
+    "timestampMs": 1580,
+    "confidence": 0.989389
+  },
+  {
+    "text": " 400",
+    "startMs": 1790,
+    "endMs": 2460,
+    "timestampMs": 2000,
+    "confidence": 0.910721
+  },
+  {
+    "text": "-",
+    "startMs": 2460,
+    "endMs": 2530,
+    "timestampMs": 2000,
+    "confidence": 0.539077
+  },
+  {
+    "text": "ton",
+    "startMs": 2530,
+    "endMs": 2860,
+    "timestampMs": 2520,
+    "confidence": 0.991063
+  },
+  {
+    "text": " plane",
+    "startMs": 2860,
+    "endMs": 3200,
+    "timestampMs": 3000,
+    "confidence": 0.907934
+  },
+  {
+    "text": " through",
+    "startMs": 3200,
+    "endMs": 3790,
+    "timestampMs": 3340,
+    "confidence": 0.955418
+  },
+  {
+    "text": " the",
+    "startMs": 3790,
+    "endMs": 3920,
+    "timestampMs": 3460,
+    "confidence": 0.99818
+  },
+  {
+    "text": " sky",
+    "startMs": 3920,
+    "endMs": 4560,
+    "timestampMs": 3700,
+    "confidence": 0.99723
+  },
+  {
+    "text": "?",
+    "startMs": 4560,
+    "endMs": 4560,
+    "timestampMs": 4580,
+    "confidence": 0.986613
+  },
+  {
+    "text": " It",
+    "startMs": 4560,
+    "endMs": 4730,
+    "timestampMs": 4640,
+    "confidence": 0.996063
+  },
+  {
+    "text": " all",
+    "startMs": 4730,
+    "endMs": 4990,
+    "timestampMs": 4780,
+    "confidence": 0.997208
+  },
+  {
+    "text": " comes",
+    "startMs": 4990,
+    "endMs": 5420,
+    "timestampMs": 5000,
+    "confidence": 0.998363
+  },
+  {
+    "text": " down",
+    "startMs": 5420,
+    "endMs": 5770,
+    "timestampMs": 5260,
+    "confidence": 0.996314
+  },
+  {
+    "text": " to",
+    "startMs": 5770,
+    "endMs": 5940,
+    "timestampMs": 5480,
+    "confidence": 0.997409
+  },
+  {
+    "text": " four",
+    "startMs": 5940,
+    "endMs": 6290,
+    "timestampMs": 5740,
+    "confidence": 0.873916
+  },
+  {
+    "text": " steps",
+    "startMs": 6290,
+    "endMs": 6830,
+    "timestampMs": 6160,
+    "confidence": 0.998875
+  },
+  {
+    "text": ".",
+    "startMs": 6830,
+    "endMs": 6840,
+    "timestampMs": 6820,
+    "confidence": 0.638935
+  },
+  {
+    "text": " S",
+    "startMs": 6840,
+    "endMs": 6970,
+    "timestampMs": 7000,
+    "confidence": 0.817768
+  },
+  {
+    "text": "uck",
+    "startMs": 6970,
+    "endMs": 7500,
+    "timestampMs": 7140,
+    "confidence": 0.988267
+  },
+  {
+    "text": ",",
+    "startMs": 7500,
+    "endMs": 7620,
+    "timestampMs": 7460,
+    "confidence": 0.91317
+  },
+  {
+    "text": " squeeze",
+    "startMs": 7620,
+    "endMs": 8540,
+    "timestampMs": 7740,
+    "confidence": 0.993269
+  },
+  {
+    "text": ",",
+    "startMs": 8540,
+    "endMs": 8800,
+    "timestampMs": 8460,
+    "confidence": 0.982555
+  },
+  {
+    "text": " bang",
+    "startMs": 8800,
+    "endMs": 9320,
+    "timestampMs": 8680,
+    "confidence": 0.983086
+  },
+  {
+    "text": ",",
+    "startMs": 9320,
+    "endMs": 9580,
+    "timestampMs": 9120,
+    "confidence": 0.983235
+  },
+  {
+    "text": " blow",
+    "startMs": 9580,
+    "endMs": 10520,
+    "timestampMs": 9420,
+    "confidence": 0.99123
+  },
+  {
+    "text": ".",
+    "startMs": 10520,
+    "endMs": 10520,
+    "timestampMs": 10480,
+    "confidence": 0.962766
+  },
+  {
+    "text": " First",
+    "startMs": 10520,
+    "endMs": 10980,
+    "timestampMs": 10840,
+    "confidence": 0.998289
+  },
+  {
+    "text": ",",
+    "startMs": 10980,
+    "endMs": 11360,
+    "timestampMs": 11180,
+    "confidence": 0.957689
+  },
+  {
+    "text": " the",
+    "startMs": 11360,
+    "endMs": 11430,
+    "timestampMs": 11420,
+    "confidence": 0.993566
+  },
+  {
+    "text": " giant",
+    "startMs": 11430,
+    "endMs": 12000,
+    "timestampMs": 11720,
+    "confidence": 0.972897
+  },
+  {
+    "text": " fan",
+    "startMs": 12000,
+    "endMs": 12160,
+    "timestampMs": 12080,
+    "confidence": 0.998173
+  },
+  {
+    "text": " pulls",
+    "startMs": 12160,
+    "endMs": 12640,
+    "timestampMs": 12480,
+    "confidence": 0.987789
+  },
+  {
+    "text": " in",
+    "startMs": 12640,
+    "endMs": 12800,
+    "timestampMs": 12720,
+    "confidence": 0.984367
+  },
+  {
+    "text": " more",
+    "startMs": 12800,
+    "endMs": 13080,
+    "timestampMs": 12940,
+    "confidence": 0.948527
+  },
+  {
+    "text": " than",
+    "startMs": 13080,
+    "endMs": 13200,
+    "timestampMs": 13120,
+    "confidence": 0.869495
+  },
+  {
+    "text": " a",
+    "startMs": 13200,
+    "endMs": 13370,
+    "timestampMs": 13240,
+    "confidence": 0.965806
+  },
+  {
+    "text": " ton",
+    "startMs": 13370,
+    "endMs": 13640,
+    "timestampMs": 13520,
+    "confidence": 0.992698
+  },
+  {
+    "text": " of",
+    "startMs": 13640,
+    "endMs": 13850,
+    "timestampMs": 13720,
+    "confidence": 0.914222
+  },
+  {
+    "text": " air",
+    "startMs": 13850,
+    "endMs": 14190,
+    "timestampMs": 13960,
+    "confidence": 0.998782
+  },
+  {
+    "text": " every",
+    "startMs": 14190,
+    "endMs": 14560,
+    "timestampMs": 14400,
+    "confidence": 0.677845
+  },
+  {
+    "text": " second",
+    "startMs": 14560,
+    "endMs": 15480,
+    "timestampMs": 14800,
+    "confidence": 0.961515
+  },
+  {
+    "text": ".",
+    "startMs": 15480,
+    "endMs": 15480,
+    "timestampMs": 15480,
+    "confidence": 0.993456
+  },
+  {
+    "text": " Next",
+    "startMs": 15480,
+    "endMs": 15800,
+    "timestampMs": 15780,
+    "confidence": 0.998742
+  },
+  {
+    "text": ",",
+    "startMs": 15800,
+    "endMs": 15940,
+    "timestampMs": 16160,
+    "confidence": 0.981148
+  },
+  {
+    "text": " rows",
+    "startMs": 15940,
+    "endMs": 16290,
+    "timestampMs": 16480,
+    "confidence": 0.986084
+  },
+  {
+    "text": " of",
+    "startMs": 16290,
+    "endMs": 16400,
+    "timestampMs": 16720,
+    "confidence": 0.99866
+  },
+  {
+    "text": " compressor",
+    "startMs": 16400,
+    "endMs": 17180,
+    "timestampMs": 17060,
+    "confidence": 0.987496
+  },
+  {
+    "text": " blades",
+    "startMs": 17180,
+    "endMs": 17680,
+    "timestampMs": 17480,
+    "confidence": 0.991782
+  },
+  {
+    "text": " squeeze",
+    "startMs": 17680,
+    "endMs": 18240,
+    "timestampMs": 17920,
+    "confidence": 0.91726
+  },
+  {
+    "text": " that",
+    "startMs": 18240,
+    "endMs": 18490,
+    "timestampMs": 18320,
+    "confidence": 0.934203
+  },
+  {
+    "text": " air",
+    "startMs": 18490,
+    "endMs": 18680,
+    "timestampMs": 18600,
+    "confidence": 0.994427
+  },
+  {
+    "text": " to",
+    "startMs": 18680,
+    "endMs": 18970,
+    "timestampMs": 18760,
+    "confidence": 0.78305
+  },
+  {
+    "text": " 40",
+    "startMs": 18970,
+    "endMs": 19310,
+    "timestampMs": 19080,
+    "confidence": 0.96322
+  },
+  {
+    "text": " times",
+    "startMs": 19310,
+    "endMs": 19760,
+    "timestampMs": 19600,
+    "confidence": 0.962821
+  },
+  {
+    "text": " its",
+    "startMs": 19760,
+    "endMs": 19990,
+    "timestampMs": 19800,
+    "confidence": 0.93702
+  },
+  {
+    "text": " pressure",
+    "startMs": 19990,
+    "endMs": 20860,
+    "timestampMs": 20060,
+    "confidence": 0.994712
+  },
+  {
+    "text": ".",
+    "startMs": 20860,
+    "endMs": 20860,
+    "timestampMs": 20960,
+    "confidence": 0.908311
+  },
+  {
+    "text": " Then",
+    "startMs": 20860,
+    "endMs": 21230,
+    "timestampMs": 21120,
+    "confidence": 0.995966
+  },
+  {
+    "text": ",",
+    "startMs": 21230,
+    "endMs": 21570,
+    "timestampMs": 21360,
+    "confidence": 0.702407
+  },
+  {
+    "text": " fuel",
+    "startMs": 21570,
+    "endMs": 21810,
+    "timestampMs": 21680,
+    "confidence": 0.921183
+  },
+  {
+    "text": " spr",
+    "startMs": 21810,
+    "endMs": 22130,
+    "timestampMs": 22120,
+    "confidence": 0.972004
+  },
+  {
+    "text": "ays",
+    "startMs": 22130,
+    "endMs": 22370,
+    "timestampMs": 22380,
+    "confidence": 0.999065
+  },
+  {
+    "text": " in",
+    "startMs": 22370,
+    "endMs": 22560,
+    "timestampMs": 22620,
+    "confidence": 0.998675
+  },
+  {
+    "text": " and",
+    "startMs": 22560,
+    "endMs": 22840,
+    "timestampMs": 22840,
+    "confidence": 0.989019
+  },
+  {
+    "text": " ign",
+    "startMs": 22840,
+    "endMs": 23120,
+    "timestampMs": 22980,
+    "confidence": 0.998791
+  },
+  {
+    "text": "ites",
+    "startMs": 23120,
+    "endMs": 23720,
+    "timestampMs": 23300,
+    "confidence": 0.996647
+  },
+  {
+    "text": ",",
+    "startMs": 23720,
+    "endMs": 23740,
+    "timestampMs": 23680,
+    "confidence": 0.936317
+  },
+  {
+    "text": " burning",
+    "startMs": 23740,
+    "endMs": 24260,
+    "timestampMs": 23920,
+    "confidence": 0.90803
+  },
+  {
+    "text": " hotter",
+    "startMs": 24260,
+    "endMs": 24720,
+    "timestampMs": 24320,
+    "confidence": 0.997
+  },
+  {
+    "text": " than",
+    "startMs": 24720,
+    "endMs": 25020,
+    "timestampMs": 24620,
+    "confidence": 0.995877
+  },
+  {
+    "text": " molten",
+    "startMs": 25020,
+    "endMs": 25440,
+    "timestampMs": 24840,
+    "confidence": 0.997484
+  },
+  {
+    "text": " lava",
+    "startMs": 25440,
+    "endMs": 26040,
+    "timestampMs": 25280,
+    "confidence": 0.997685
+  },
+  {
+    "text": ".",
+    "startMs": 26040,
+    "endMs": 26040,
+    "timestampMs": 26020,
+    "confidence": 0.994936
+  },
+  {
+    "text": " The",
+    "startMs": 26070,
+    "endMs": 26280,
+    "timestampMs": 26120,
+    "confidence": 0.997594
+  },
+  {
+    "text": " hot",
+    "startMs": 26280,
+    "endMs": 26520,
+    "timestampMs": 26300,
+    "confidence": 0.997347
+  },
+  {
+    "text": " gas",
+    "startMs": 26520,
+    "endMs": 26760,
+    "timestampMs": 26560,
+    "confidence": 0.997094
+  },
+  {
+    "text": " spins",
+    "startMs": 26760,
+    "endMs": 27160,
+    "timestampMs": 27020,
+    "confidence": 0.979344
+  },
+  {
+    "text": " a",
+    "startMs": 27160,
+    "endMs": 27300,
+    "timestampMs": 27220,
+    "confidence": 0.998435
+  },
+  {
+    "text": " turbine",
+    "startMs": 27300,
+    "endMs": 27790,
+    "timestampMs": 27520,
+    "confidence": 0.996424
+  },
+  {
+    "text": ",",
+    "startMs": 27790,
+    "endMs": 28060,
+    "timestampMs": 27980,
+    "confidence": 0.736716
+  },
+  {
+    "text": " which",
+    "startMs": 28060,
+    "endMs": 28360,
+    "timestampMs": 28160,
+    "confidence": 0.998896
+  },
+  {
+    "text": " drives",
+    "startMs": 28360,
+    "endMs": 28840,
+    "timestampMs": 28420,
+    "confidence": 0.996489
+  },
+  {
+    "text": " the",
+    "startMs": 28840,
+    "endMs": 29070,
+    "timestampMs": 28700,
+    "confidence": 0.997805
+  },
+  {
+    "text": " fan",
+    "startMs": 29070,
+    "endMs": 29450,
+    "timestampMs": 28980,
+    "confidence": 0.998919
+  },
+  {
+    "text": ",",
+    "startMs": 29450,
+    "endMs": 29480,
+    "timestampMs": 29380,
+    "confidence": 0.884578
+  },
+  {
+    "text": " then",
+    "startMs": 29480,
+    "endMs": 29800,
+    "timestampMs": 29580,
+    "confidence": 0.982491
+  },
+  {
+    "text": " blasts",
+    "startMs": 29800,
+    "endMs": 30280,
+    "timestampMs": 29880,
+    "confidence": 0.967555
+  },
+  {
+    "text": " out",
+    "startMs": 30280,
+    "endMs": 30520,
+    "timestampMs": 30340,
+    "confidence": 0.998944
+  },
+  {
+    "text": " the",
+    "startMs": 30520,
+    "endMs": 30750,
+    "timestampMs": 30480,
+    "confidence": 0.997128
+  },
+  {
+    "text": " back",
+    "startMs": 30750,
+    "endMs": 31400,
+    "timestampMs": 30720,
+    "confidence": 0.997096
+  },
+  {
+    "text": ".",
+    "startMs": 31400,
+    "endMs": 31400,
+    "timestampMs": 31400,
+    "confidence": 0.989247
+  },
+  {
+    "text": " But",
+    "startMs": 31400,
+    "endMs": 31590,
+    "timestampMs": 31480,
+    "confidence": 0.99441
+  },
+  {
+    "text": " here",
+    "startMs": 31590,
+    "endMs": 31850,
+    "timestampMs": 31640,
+    "confidence": 0.959379
+  },
+  {
+    "text": "'s",
+    "startMs": 31850,
+    "endMs": 31980,
+    "timestampMs": 31760,
+    "confidence": 0.978629
+  },
+  {
+    "text": " the",
+    "startMs": 31980,
+    "endMs": 32170,
+    "timestampMs": 31860,
+    "confidence": 0.997318
+  },
+  {
+    "text": " twist",
+    "startMs": 32170,
+    "endMs": 32720,
+    "timestampMs": 32080,
+    "confidence": 0.998748
+  },
+  {
+    "text": ".",
+    "startMs": 32720,
+    "endMs": 32720,
+    "timestampMs": 32980,
+    "confidence": 0.773899
+  },
+  {
+    "text": " Most",
+    "startMs": 32720,
+    "endMs": 33020,
+    "timestampMs": 32980,
+    "confidence": 0.996295
+  },
+  {
+    "text": " of",
+    "startMs": 33020,
+    "endMs": 33170,
+    "timestampMs": 33200,
+    "confidence": 0.998571
+  },
+  {
+    "text": " the",
+    "startMs": 33170,
+    "endMs": 33460,
+    "timestampMs": 33300,
+    "confidence": 0.998167
+  },
+  {
+    "text": " thrust",
+    "startMs": 33460,
+    "endMs": 33840,
+    "timestampMs": 33540,
+    "confidence": 0.999085
+  },
+  {
+    "text": " comes",
+    "startMs": 33840,
+    "endMs": 34230,
+    "timestampMs": 33920,
+    "confidence": 0.997274
+  },
+  {
+    "text": " from",
+    "startMs": 34230,
+    "endMs": 34530,
+    "timestampMs": 34180,
+    "confidence": 0.998631
+  },
+  {
+    "text": " cold",
+    "startMs": 34530,
+    "endMs": 34830,
+    "timestampMs": 34460,
+    "confidence": 0.998035
+  },
+  {
+    "text": " air",
+    "startMs": 34830,
+    "endMs": 35060,
+    "timestampMs": 34940,
+    "confidence": 0.996168
+  },
+  {
+    "text": " the",
+    "startMs": 35060,
+    "endMs": 35300,
+    "timestampMs": 35160,
+    "confidence": 0.975202
+  },
+  {
+    "text": " fan",
+    "startMs": 35300,
+    "endMs": 35520,
+    "timestampMs": 35420,
+    "confidence": 0.998096
+  },
+  {
+    "text": " pushes",
+    "startMs": 35520,
+    "endMs": 35970,
+    "timestampMs": 35720,
+    "confidence": 0.991172
+  },
+  {
+    "text": " around",
+    "startMs": 35970,
+    "endMs": 36420,
+    "timestampMs": 36100,
+    "confidence": 0.996675
+  },
+  {
+    "text": " the",
+    "startMs": 36420,
+    "endMs": 36640,
+    "timestampMs": 36260,
+    "confidence": 0.998927
+  },
+  {
+    "text": " core",
+    "startMs": 36640,
+    "endMs": 37240,
+    "timestampMs": 36540,
+    "confidence": 0.992988
+  },
+  {
+    "text": ".",
+    "startMs": 37240,
+    "endMs": 37240,
+    "timestampMs": 37220,
+    "confidence": 0.988248
+  },
+  {
+    "text": " Follow",
+    "startMs": 37240,
+    "endMs": 37660,
+    "timestampMs": 37440,
+    "confidence": 0.991705
+  },
+  {
+    "text": " for",
+    "startMs": 37660,
+    "endMs": 37780,
+    "timestampMs": 37680,
+    "confidence": 0.989885
+  },
+  {
+    "text": " more",
+    "startMs": 37780,
+    "endMs": 38020,
+    "timestampMs": 37900,
+    "confidence": 0.999037
+  },
+  {
+    "text": " how",
+    "startMs": 38020,
+    "endMs": 38200,
+    "timestampMs": 38200,
+    "confidence": 0.870019
+  },
+  {
+    "text": " it",
+    "startMs": 38200,
+    "endMs": 38340,
+    "timestampMs": 38320,
+    "confidence": 0.998982
+  },
+  {
+    "text": " works",
+    "startMs": 38340,
+    "endMs": 38680,
+    "timestampMs": 38560,
+    "confidence": 0.999325
+  },
+  {
+    "text": ".",
+    "startMs": 38680,
+    "endMs": 38840,
+    "timestampMs": 38820,
+    "confidence": 0.847937
+  }
+]

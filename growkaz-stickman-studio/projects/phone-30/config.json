@@ -1,0 +1,23 @@
+{
+    "title":  "What If You Stopped Using Your Phone for 30 Days",
+    "aspect":  "9:16",
+    "resolution":  "1080p",
+    "fps":  24,
+    "style":  "sakura",
+    "voiceover":  "input/voiceover.mp3",
+    "script":  "input/script.txt",
+    "duration":  51.566,
+    "captions":  true,
+    "bars":  null,
+    "fadeIn":  0.5,
+    "fadeOut":  0.8,
+    "music":  {
+                  "enabled":  true,
+                  "gainDb":  -17
+              },
+    "sfx":  {
+                "enabled":  true,
+                "gainDb":  -6
+            },
+    "loudness":  -14
+}
